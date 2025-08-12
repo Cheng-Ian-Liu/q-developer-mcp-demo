@@ -1,1 +1,1 @@
-first file
+This is an sample repo for Q developer + MCP demo at MWC
