@@ -1,1 +1,1 @@
-This is an sample repo for Q developer + MCP demo at AWS re:Invent 2025
+This is a sample repo for Q developer + MCP demo at AWS re:Invent 2025
